@@ -1,7 +1,7 @@
-# **✌️Hey, I'm a Front-End Developer✌️**
+# **Front-End Developer**
 ### 💻 About me:
 ____
-My name is Roman, and I am focused on creating websites and applications. <br />
+My name is Roman, and I focus on creating websites and web applications <br />
 ### 🧰 Languages and Tools:
 ____
 
@@ -26,5 +26,3 @@ ____
 	<img align="left" alt="Gmail" title="Gmail" width="32" src="https://cdn.simpleicons.org/gmail"/>
 </a>
 <br /> <br /> <br />
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Devf1s&hide=prs,issues&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
