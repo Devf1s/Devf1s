@@ -1,7 +1,7 @@
-# **Front-End Developer**
+# **Web Developer**
 ### 💻 About me:
 ____
-My name is Roman, and I focus on creating websites and web applications <br />
+Focus on creating websites and web applications <br />
 ### 🧰 Languages and Tools:
 ____
 
